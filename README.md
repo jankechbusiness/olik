@@ -1,24 +1,25 @@
 # olik — Personal Portfolio
 
-A responsive Czech/English personal portfolio for a young web designer and frontend developer.
+A playful, colorful and responsive Czech/English portfolio for Oliver, a web designer and frontend developer.
 
 ## Run locally
 Open `index.html` in a browser. No build step or package manager is required.
 
 ## Customize
-- Replace `[Jméno]` in the hero and footer.
-- Replace `[tvuj@email.cz]` in both contact links.
-- Update the four sample concept cards in the Projects section with real work when available. They are explicitly labelled as concepts and are not presented as client projects.
+- Change the name in the hero and footer if needed.
+- Contact email: `jankechbusiness@gmail.com`.
+- Update the two project descriptions, links and screenshot URLs in the Projects section.
+- The current project cards link to `https://officeimpact.co/` and `https://slepa-mapa.cz/`. Their thumbnails are loaded from thum.io screenshot URLs.
 - Edit the `copy` object near the bottom of `index.html` to change Czech and English text.
-- Update the page title, description and Open Graph metadata in `<head>`.
 
 ## Features
-- Dark visual theme with violet/blue accents.
-- Responsive layout and sticky navigation.
-- Instant CZ / EN language switch with local preference.
-- Scroll reveal, hover interactions and animated hero artwork.
+- Colorful electronic-inspired visual style with gradients and glow accents.
+- Dark and light themes with saved preference.
+- Czech / English language switch with saved preference.
+- Responsive layout, sticky navigation, scroll reveals and hover interactions.
+- Project cards with screenshot previews and external links.
 - Respects `prefers-reduced-motion`.
-- Semantic sections, accessible language buttons and basic SEO metadata.
+- Semantic sections, accessible controls and basic SEO metadata.
 
 ## Publish with GitHub Pages
-In repository **Settings → Pages**, choose **Deploy from a branch**, select `main` and `/ (root)`, then save. GitHub Pages will publish the site at the repository's Pages URL once deployment completes.
+In repository **Settings → Pages**, choose **Deploy from a branch**, select `main` and `/ (root)`, then save.
