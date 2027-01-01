@@ -46,9 +46,60 @@
     body[data-theme="light"] .contact-mail{border-color:rgba(31,25,65,.4)}
     @media(max-width:620px){.project-preview{height:230px}.theme-toggle{padding:7px 9px}.theme-toggle #themeLabel{display:none}}
 
+  
+    /* Playful motion system: editorial type, vivid accents and scroll velocity blur */
+    :root{--pink:#ff62c8;--lime:#d8ff57;--cyan:#54e8ff;--violet:#9b7bff}
+    body{background-color:var(--bg)}
+    .nav{transition:background .35s,backdrop-filter .35s}
+    .brand{font-size:22px;letter-spacing:-.09em}
+    .brand span{color:var(--pink)}
+    .hero{isolation:isolate}
+    .hero:after{content:"";position:absolute;z-index:-1;right:-7vw;top:7%;width:42vw;height:42vw;max-width:560px;max-height:560px;border-radius:48% 52% 62% 38%;background:conic-gradient(from 25deg,var(--pink),var(--violet),var(--cyan),var(--lime),var(--pink));filter:blur(75px);opacity:.13;animation:blobspin 22s linear infinite}
+    @keyframes blobspin{to{transform:rotate(360deg)}}
+    .hero h1{font-size:clamp(64px,10vw,132px);letter-spacing:-.105em;line-height:.86}
+    .hero h1 .gradient{display:inline-block;text-shadow:0 12px 50px rgba(255,98,200,.14)}
+    .hero-copy{font-size:clamp(16px,1.5vw,19px);max-width:520px}
+    .btn{border-radius:100px;padding:15px 22px}
+    .primary{background:linear-gradient(110deg,var(--lime),#b7ff9a);color:#171727;box-shadow:0 8px 35px rgba(216,255,87,.14)}
+    .secondary{border:1px solid rgba(255,255,255,.28)}
+    .section-head h2{font-size:clamp(42px,6.4vw,76px);letter-spacing:-.09em}
+    .eyebrow{color:var(--cyan)}
+    .fact,.skill,.step{border-radius:18px}
+    .skill{min-height:165px;position:relative;overflow:hidden}
+    .skill:after{content:"";position:absolute;width:80px;height:80px;border-radius:50%;right:-35px;bottom:-45px;background:var(--pink);filter:blur(28px);opacity:.28;transition:transform .35s}
+    .skill:hover:after{transform:scale(2)}
+    .project{border-radius:22px;transition:transform .45s cubic-bezier(.2,.8,.2,1),border-color .3s,box-shadow .3s}
+    .project:hover{transform:translateY(-9px) rotate(-.35deg);box-shadow:0 24px 70px rgba(0,0,0,.22)}
+    .project-preview{height:clamp(220px,27vw,350px);position:relative}
+    .project-shot{transform:scale(1.015);filter:saturate(1.2) contrast(1.03)}
+    .project:hover .project-shot{transform:scale(1.075);filter:saturate(1.4) contrast(1.04)}
+    .project-info{padding:25px}
+    .project-info h3{font-size:24px;letter-spacing:-.06em}
+    .project-kicker{color:var(--lime)}
+    .tag{border-radius:99px;padding:6px 10px}
+    .step{border:1px solid var(--line);border-top:3px solid var(--pink);padding:24px;background:linear-gradient(145deg,rgba(255,98,200,.08),rgba(84,232,255,.025))}
+    .step:nth-child(2){border-top-color:var(--cyan)}.step:nth-child(3){border-top-color:var(--lime)}.step:nth-child(4){border-top-color:var(--violet)}
+    .contact-panel{border-radius:26px;background:radial-gradient(circle at 90% 15%,rgba(255,98,200,.2),transparent 30%),radial-gradient(circle at 8% 95%,rgba(84,232,255,.13),transparent 32%),#171525}
+    .contact-panel h2{font-size:clamp(45px,7vw,86px);letter-spacing:-.095em}
+    .reveal{opacity:0;transform:translate3d(0,55px,0) scale(.975);filter:blur(12px);will-change:transform,filter,opacity;transition:opacity .85s cubic-bezier(.2,.75,.2,1),transform .85s cubic-bezier(.2,.75,.2,1),filter .85s cubic-bezier(.2,.75,.2,1)}
+    .reveal.visible{opacity:1;transform:translate3d(0,0,0) scale(1);filter:blur(0)}
+    .reveal.motion-left{transform:translate3d(-65px,35px,0) scale(.97);filter:blur(14px)}
+    .reveal.motion-right{transform:translate3d(65px,35px,0) scale(.97);filter:blur(14px)}
+    .reveal.motion-left.visible,.reveal.motion-right.visible{transform:translate3d(0,0,0) scale(1);filter:blur(0)}
+    .scroll-progress{position:fixed;z-index:50;top:0;left:0;height:3px;width:100%;transform:scaleX(0);transform-origin:left;background:linear-gradient(90deg,var(--pink),var(--violet),var(--cyan),var(--lime));pointer-events:none}
+    .scroll-smear{position:fixed;inset:-8vh -8vw;z-index:40;pointer-events:none;opacity:0;background:linear-gradient(110deg,transparent 30%,rgba(255,98,200,.035) 48%,rgba(84,232,255,.04) 56%,transparent 75%);mix-blend-mode:screen;will-change:transform,opacity;transform:translate3d(0,0,0)}
+    .float-sticker{position:absolute;font:10px 'DM Mono';letter-spacing:.1em;border:1px solid rgba(255,255,255,.3);border-radius:100px;padding:10px 13px;background:rgba(20,18,38,.68);backdrop-filter:blur(12px);color:white;transform:rotate(8deg);animation:stickerbob 4.5s ease-in-out infinite}
+    .sticker-one{top:12%;right:2%}.sticker-two{bottom:17%;left:0;transform:rotate(-9deg);animation-delay:-2s}
+    @keyframes stickerbob{50%{translate:0 -12px;rotate:-5deg}}
+    body[data-theme="light"] .contact-panel{background:radial-gradient(circle at 90% 15%,rgba(255,98,200,.15),transparent 30%),radial-gradient(circle at 8% 95%,rgba(84,232,255,.14),transparent 32%),#fff}
+    body[data-theme="light"] .float-sticker{background:rgba(255,255,255,.8);color:#29213f;border-color:rgba(30,20,60,.2)}
+    @media(max-width:620px){.hero h1{font-size:clamp(66px,17vw,98px)}.float-sticker{font-size:8px}.sticker-one{right:0}.sticker-two{left:0}.project-info{padding:20px}}
+    @media(prefers-reduced-motion:reduce){.reveal,.reveal.motion-left,.reveal.motion-right{filter:none;transform:none;transition:none}.scroll-smear,.float-sticker{display:none}.hero:after{animation:none}}
+
   </style>
 </head>
 <body>
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div><div class="scroll-smear" id="scrollSmear" aria-hidden="true"></div>
 <header class="nav"><div class="wrap nav-inner">
   <a class="brand" href="#home" aria-label="Portfolio home">olik<span>.</span></a>
   <nav class="nav-links" aria-label="Main navigation">
@@ -64,7 +115,7 @@
     <p class="hero-copy" data-i18n="heroCopy">15letý web designer, který mění kreativní nápady v moderní digitální projekty. Rád navrhuji a tvořím weby, které dobře vypadají a skvěle fungují.</p>
     <div class="actions"><a class="btn primary" href="#projects"><span data-i18n="viewWork">Prohlédnout projekty</span> ↗</a><a class="btn secondary" href="#contact" data-i18n="getInTouch">Kontaktovat mě</a></div>
   </div>
-  <div class="hero-art" aria-hidden="true"><div class="orbit"></div><div class="orb"></div><div class="art-label">DESIGN / BUILD / CREATE</div></div>
+  <div class="hero-art" aria-hidden="true"><div class="orbit"></div><div class="orb"></div><div class="art-label">DESIGN / BUILD / CREATE</div><span class="float-sticker sticker-one">MAKE IT LOUD ✳</span><span class="float-sticker sticker-two">PIXELS WITH PURPOSE ↗</span></div>
 </div><div class="wrap scroll-note mono" data-i18n="scroll">SCROLL TO EXPLORE</div></section>
 <section id="about"><div class="wrap"><div class="section-head reveal"><div><p class="eyebrow">01 / ABOUT</p><h2 data-i18n="aboutTitle">Za obrazovkou.</h2></div><p class="section-intro" data-i18n="aboutIntro">Zvědavost, kreativita a chuť posouvat každý další projekt o kus dál.</p></div>
   <div class="about-grid"><p class="about-text reveal" data-i18n="aboutText">Baví mě spojovat <span>čistý design s funkčním kódem.</span> Zkoumám nové nápady, učím se moderní technologie a postupně proměňuji návrhy ve skutečné webové zážitky.</p>
@@ -94,5 +145,29 @@ themeButton.addEventListener("click",()=>setTheme(document.body.dataset.theme===
 
 const reduce=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 if("IntersectionObserver"in window&&!reduce){const io=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add("visible");io.unobserve(entry.target)}}),{threshold:.12});document.querySelectorAll(".reveal").forEach(el=>io.observe(el))}else document.querySelectorAll(".reveal").forEach(el=>el.classList.add("visible"));
+
+/* Scroll choreography: velocity-sensitive blur, directional reveals and progress */
+if(!reduce){
+  const progress=document.getElementById("scrollProgress"),smear=document.getElementById("scrollSmear");
+  let lastY=window.scrollY,lastT=performance.now(),velocity=0,raf=0,smearPower=0;
+  const revealItems=[...document.querySelectorAll(".reveal")];
+  revealItems.forEach((el,i)=>{if(i%3===1)el.classList.add("motion-left");else if(i%3===2)el.classList.add("motion-right")});
+  function paintScroll(now){
+    const y=window.scrollY,max=Math.max(1,document.documentElement.scrollHeight-innerHeight);
+    const dt=Math.max(12,now-lastT),raw=(y-lastY)/dt;
+    velocity=velocity*.72+raw*.28;
+    const power=Math.min(1,Math.abs(velocity)*1.8);
+    progress.style.transform="scaleX("+Math.min(1,y/max)+")";
+    smearPower=smearPower*.72+power*.28;
+    smear.style.opacity=String(smearPower*.9);
+    smear.style.transform="translate3d("+(-velocity*95)+"px,"+(velocity*22)+"px,0) skewX("+(-velocity*12)+"deg)";
+    document.documentElement.style.setProperty("--scroll-velocity",String(Math.min(1,Math.abs(velocity))));
+    lastY=y;lastT=now;raf=0;
+  }
+  window.addEventListener("scroll",()=>{if(!raf)raf=requestAnimationFrame(paintScroll)},{passive:true});
+  window.addEventListener("resize",()=>{if(!raf)raf=requestAnimationFrame(paintScroll)},{passive:true});
+  paintScroll(performance.now());
+}
+
 </script>
 </body></html>
